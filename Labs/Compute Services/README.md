@@ -3,5 +3,5 @@
 <ul>
   <li>🖥️ Launch and configure compute resources.</li>
   <li>📦 Practice object and block storage workflows.</li>
-  <li>λ Build familiarity with serverless functions.</li>
+  <li>  Build familiarity with serverless functions.</li>
 </ul>
