@@ -154,17 +154,6 @@ Screenshot placeholder: <img width="905" height="318" alt="Screenshot 2026-07-29
 
 I had successfully completed the challenge: I created an S3 bucket, uploaded an object, made that object publicly accessible, accessed it in a browser, and listed bucket contents via the AWS CLI. I documented the steps and left placeholders for screenshots to show the most important verification points.
 
-Recommended screenshot filenames to capture and add to the repository:
-
-- ec2_instance_connect.png
-- aws_configure_and_identity.png
-- s3_create_bucket_cli.png
-- s3_upload_object_cli.png
-- s3_ls_bucket.png
-- s3_put_object_acl.png
-- browser_object_view.png
-- s3api_head_object.png
-- troubleshooting_s3.png
 
 ---
 
