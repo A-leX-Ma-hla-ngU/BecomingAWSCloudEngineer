@@ -6,10 +6,22 @@ A practical learning portfolio documenting my development toward cloud operation
 
 ## GitHub Learn badges and credentials
 
-- **Badge / credential:** Microsoft Pro Badge: GiftHub Copilot - Profecient 
+- **Badge:** Microsoft Pro Badge: GiftHub Copilot - Profecient 
 https://www.credly.com/badges/0413fe96-12d5-4955-b872-064f2fbe5110/linked_in?t=tp3vyx
 
+- **Credential:** AWS SimuLearn : Cloud First Steps
+  [790a7521-759b-4c3e-913c-ea4f5b941070.pdf](https://github.com/user-attachments/files/35675816/790a7521-759b-4c3e-913c-ea4f5b941070.pdf)
 
+
+- **Credential:** AWS SimuLearn : Cloud Computing Essentials
+  [8e75a1cd-bf04-4eb7-975c-ee97a1bcab99.pdf](https://github.com/user-attachments/files/35675836/8e75a1cd-bf04-4eb7-975c-ee97a1bcab99.pdf)
+
+
+ **Credential:** AWS SimuLearn: Cloud Economics
+ [d716ada8-0e57-4c6f-aad6-9aa951287030.pdf](https://github.com/user-attachments/files/35675869/d716ada8-0e57-4c6f-aad6-9aa951287030.pdf)
+
+
+ 
 ## Start here
 
 - [AWS and Linux labs](Labs/README.md) — browse guided lab notes by technical area.
