@@ -17,7 +17,7 @@ https://www.credly.com/badges/0413fe96-12d5-4955-b872-064f2fbe5110/linked_in?t=t
   [8e75a1cd-bf04-4eb7-975c-ee97a1bcab99.pdf](https://github.com/user-attachments/files/35675836/8e75a1cd-bf04-4eb7-975c-ee97a1bcab99.pdf)
 
 
- **Credential:** AWS SimuLearn: Cloud Economics
+- **Credential:** AWS SimuLearn: Cloud Economics
  [d716ada8-0e57-4c6f-aad6-9aa951287030.pdf](https://github.com/user-attachments/files/35675869/d716ada8-0e57-4c6f-aad6-9aa951287030.pdf)
 
 
