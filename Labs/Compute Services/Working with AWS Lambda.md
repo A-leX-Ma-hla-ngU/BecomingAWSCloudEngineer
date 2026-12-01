@@ -100,9 +100,7 @@ Screenshot placeholder:
 
 
 - I added the `pymysqlLibrary` layer (version 1) to the function so it could import PyMySQL without bundling it in the deployment package.
-
-Screenshot placeholder: `screenshots/add_layer_to_function.png` — (Layers panel showing the layer attached)
-
+ 
 - I uploaded the `salesAnalysisReportDataExtractor-v3.zip` package, set the handler to `salesAnalysisReportDataExtractor.lambda_handler`, and reviewed the Python code in the console editor. The code expected the database connection info (dbURL, dbName, dbUser, dbPassword) in the event payload.
 
 Screenshot placeholder: 
